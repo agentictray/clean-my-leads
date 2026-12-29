@@ -1,0 +1,35 @@
+{
+ "pages": [
+  {
+   "url": "https://fernhill.example/",
+   "text": "Fernhill Outdoor | Boots, tents and packs\nOutdoor gear, shipped from Leeds.\nCareers News Help\nFree returns on every pair of boots."
+  },
+  {
+   "url": "https://fernhill.example/careers",
+   "text": "Careers at Fernhill Outdoor\n\nWe make gear for bad weather.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Specialist",
+   "date": "2026-12-18",
+   "url": "https://boards.greenhouse.io/fernhill/jobs/4100",
+   "place": "Leeds",
+   "text": "You answer our customers by chat and email. We get about 900 questions a week in winter."
+  },
+  {
+   "title": "Support Automation Manager",
+   "date": "2026-12-09",
+   "url": "https://boards.greenhouse.io/fernhill/jobs/4101",
+   "place": "Leeds",
+   "text": "Choose and run the tools that answer repeat questions about sizes and returns."
+  },
+  {
+   "title": "Warehouse Lead",
+   "date": "2026-11-20",
+   "url": "https://boards.greenhouse.io/fernhill/jobs/4102",
+   "place": "Leeds",
+   "text": "Run the evening shift in our warehouse."
+  }
+ ]
+}

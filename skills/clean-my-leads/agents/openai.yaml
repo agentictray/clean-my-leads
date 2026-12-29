@@ -1,0 +1,4 @@
+interface:
+  display_name: "clean-my-leads"
+  short_description: "Find the fake leads in your list, email the real ones"
+  default_prompt: "Use $clean-my-leads to check my list of companies and tell me who to write to first."

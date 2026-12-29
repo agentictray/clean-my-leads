@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://junobilling.example/",
+   "text": "Juno | Billing for clinics\nSend clinic bills in one click.\nCareers\nJuno sends the bill, chases it and books it."
+  },
+  {
+   "url": "https://junobilling.example/careers",
+   "text": "Careers at Juno\n\nWe are nine people.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Agent",
+   "date": "2026-12-22",
+   "url": "https://jobs.lever.co/junotalent/junotalent-0",
+   "place": "Remote",
+   "text": "Juno Talent finds support staff for brands across Europe. You join our talent marketplace."
+  },
+  {
+   "title": "Product Designer",
+   "date": "2026-12-10",
+   "url": "https://jobs.ashbyhq.com/junobilling/junobilling-0",
+   "place": "Oslo",
+   "text": "Design our app with the two founders."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://harrowfinch.example/",
+   "text": "Harrow & Finch | Department store\nClothes and home.\nCareers\nVisit our stores."
+  },
+  {
+   "url": "https://harrowfinch.example/careers",
+   "text": "Careers at Harrow & Finch\n\nJobs in our stores.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Service Associate",
+   "date": "2017-09-05",
+   "url": "https://boards.greenhouse.io/harrowfinch/jobs/4100",
+   "place": "Derby",
+   "text": "Welcome our customers at the service desk."
+  },
+  {
+   "title": "Stock Associate",
+   "date": "2017-08-14",
+   "url": "https://boards.greenhouse.io/harrowfinch/jobs/4101",
+   "place": "Derby",
+   "text": "Keep our store full."
+  }
+ ]
+}

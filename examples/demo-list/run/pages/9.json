@@ -1,0 +1,21 @@
+{
+ "pages": [
+  {
+   "url": "https://bigplumb.example/",
+   "text": "Bigplumb | Plumbers, booked online\nBook a plumber today.\nCareers News\nPlumline is now part of Bigplumb. Same plumbers, new name."
+  },
+  {
+   "url": "https://bigplumb.example/careers",
+   "text": "Careers at Bigplumb\n\nOffice jobs.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Service Agent",
+   "date": "2026-12-14",
+   "url": "https://boards.greenhouse.io/bigplumb/jobs/4100",
+   "place": "Leeds",
+   "text": "Answer our customers when a pipe bursts. Nights and weekends."
+  }
+ ]
+}

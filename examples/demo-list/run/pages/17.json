@@ -1,0 +1,21 @@
+{
+ "pages": [
+  {
+   "url": "https://oakridge.example/",
+   "text": "Oakridge Contact Services\nPhones answered in your name.\nCareers\nOutsourced contact centre services for retailers."
+  },
+  {
+   "url": "https://oakridge.example/careers",
+   "text": "Careers at Oakridge Contact Services\n\nJoin the floor.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Service Advisor",
+   "date": "2026-12-23",
+   "url": "https://jobs.lever.co/oakridge/oakridge-0",
+   "place": "Cardiff",
+   "text": "You answer calls for one of our retail clients."
+  }
+ ]
+}

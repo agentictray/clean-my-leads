@@ -1,0 +1,98 @@
+[
+ {
+  "id": 1,
+  "title": "Customer Support Specialist",
+  "source": "https://boards.greenhouse.io/brightcart/jobs/4100",
+  "label": "WEAK",
+  "sentence": "You help our customers when an order goes wrong."
+ },
+ {
+  "id": 5,
+  "title": "Customer Support Specialist",
+  "source": "https://boards.greenhouse.io/fernhill/jobs/4100",
+  "label": "HIGH",
+  "sentence": "You answer our customers by chat and email. We get about 900 questions a week in winter.",
+  "second": {
+   "reason": "Told customers that answers took three days, and promised a fix before the January sale",
+   "quote": "In November you waited three days for an answer.",
+   "source": "https://fernhill.example/news",
+   "date": "2026-12-10"
+  },
+  "open_with": "About 900 questions a week land in chat and email in winter."
+ },
+ {
+  "id": 5,
+  "title": "Support Automation Manager",
+  "source": "https://boards.greenhouse.io/fernhill/jobs/4101",
+  "label": "HIGH",
+  "sentence": "Choose and run the tools that answer repeat questions about sizes and returns.",
+  "second": {
+   "reason": "Told customers that answers took three days, and promised a fix before the January sale",
+   "quote": "In November you waited three days for an answer.",
+   "source": "https://fernhill.example/news",
+   "date": "2026-12-10"
+  },
+  "open_with": "Someone has to choose the tools that answer repeat questions about sizes and returns."
+ },
+ {
+  "id": 10,
+  "title": "Customer Service Agent, Night Desk",
+  "source": "https://tidewell.example/careers",
+  "label": "WEAK",
+  "sentence": "Answer our guests at night by phone and chat."
+ },
+ {
+  "id": 11,
+  "title": "Customer Support - Korean",
+  "source": "https://jobs.ashbyhq.com/kestrelgames/kestrelgames-0",
+  "label": "WEAK",
+  "sentence": "Answer our players in Korean."
+ },
+ {
+  "id": 12,
+  "title": "Customer Service Lead, Patients",
+  "source": "https://jobs.ashbyhq.com/mosswell/mosswell-0",
+  "label": "WEAK",
+  "sentence": "You lead the team that answers our patients before and after a session."
+ },
+ {
+  "id": 1,
+  "rest": "NONE"
+ },
+ {
+  "id": 3,
+  "rest": "NONE"
+ },
+ {
+  "id": 5,
+  "rest": "NONE"
+ },
+ {
+  "id": 6,
+  "rest": "NONE"
+ },
+ {
+  "id": 8,
+  "rest": "NONE"
+ },
+ {
+  "id": 9,
+  "rest": "NONE"
+ },
+ {
+  "id": 10,
+  "rest": "NONE"
+ },
+ {
+  "id": 11,
+  "rest": "NONE"
+ },
+ {
+  "id": 12,
+  "rest": "NONE"
+ },
+ {
+  "id": 13,
+  "rest": "NONE"
+ }
+]

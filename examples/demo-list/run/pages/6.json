@@ -1,0 +1,21 @@
+{
+ "pages": [
+  {
+   "url": "https://crewdesk.example/",
+   "text": "Crewdesk Staffing Cloud | Software for staffing agencies\nRota and pay in one app.\nCareers Customers\nCrewdesk is the software a staffing agency uses to plan shifts."
+  },
+  {
+   "url": "https://crewdesk.example/careers",
+   "text": "Careers at Crewdesk Staffing Cloud\n\nJoin Crewdesk.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Specialist",
+   "date": "2026-12-17",
+   "url": "https://jobs.ashbyhq.com/crewdesk/crewdesk-0",
+   "place": "Ghent",
+   "text": "You answer our customers when payday goes wrong. We are hiring the second person on this team."
+  }
+ ]
+}

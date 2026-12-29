@@ -1,0 +1,112 @@
+{
+ "product": "Botly",
+ "ours": [
+  "We answer the questions online shops, hotels and apps get over and over: sizes, returns, where's my order",
+  "The demo answers 10 of their real questions"
+ ],
+ "drafts": [
+  {
+   "id": 5,
+   "reason": "Told customers their answers are slow",
+   "role": "head of operations",
+   "facts": [
+    {
+     "quote": "In November you waited three days for an answer.",
+     "source": "https://fernhill.example/news",
+     "date": "2026-12-10"
+    },
+    {
+     "quote": "We are fixing it before the January sale.",
+     "source": "https://fernhill.example/news",
+     "date": "2026-12-10"
+    },
+    {
+     "quote": "Most questions are about sizes and returns",
+     "source": "https://fernhill.example/help",
+     "date": "live"
+    },
+    {
+     "quote": "We get about 900 questions a week in winter.",
+     "source": "https://boards.greenhouse.io/fernhill/jobs/4100",
+     "date": "2026-12-18"
+    }
+   ],
+   "emails": [
+    {
+     "subject": "your three day wait",
+     "body": "Hi {first_name},\n\nYour news page says customers waited three days for an answer in November, and you're fixing it before the January sale. Your help page says most ask about sizes and returns. We built a tool that answers those. Want to see it answer 10 of your real questions?"
+    },
+    {
+     "subject": "Re: your three day wait",
+     "body": "Hi {first_name},\n\nHere's what the demo would show: 10 real questions from your customers, each with the answer they'd get.\n\nI'd start with which size to order and how to send a pair back, because your help page says that's most of them. You get about 900 questions a week in winter, and the January sale is close. Which question would you put first?"
+    },
+    {
+     "subject": "right person?",
+     "body": "Hi {first_name},\n\nI may be writing to the wrong person. Who looks after customer questions? If it's you and the timing is bad, reply with a month. If it's a no, reply \"no\" and I'll stop."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "reason": "Looking for someone to lead the team that answers patients",
+   "role": "person who runs patient support (the lead's job is open)",
+   "facts": [
+    {
+     "quote": "You lead the team that answers our patients before and after a session.",
+     "source": "https://jobs.ashbyhq.com/mosswell/mosswell-0",
+     "date": "2026-12-04"
+    },
+    {
+     "quote": "We have 42 physios and see 11,000 patients a month.",
+     "source": "https://mosswell.example/about",
+     "date": "live"
+    }
+   ],
+   "emails": [
+    {
+     "subject": "questions before a session",
+     "body": "Hi {first_name},\n\nYour About page says you see 11,000 patients a month, and your team answers them before and after a session. My guess is they hear the same few questions all day. We built a tool that answers those. Want to see it answer 10 of them?"
+    },
+    {
+     "subject": "Re: questions before a session",
+     "body": "Hi {first_name},\n\nHere's what the demo would show: 10 questions your patients really ask, each with the answer they'd get.\n\nI'd start with three: how to book, how to move a session, and what to have ready before it. Anything about the injury itself would stay with your team. Which one does your team hear most?"
+    },
+    {
+     "subject": "right person?",
+     "body": "Hi {first_name},\n\nI may be writing to the wrong person. Who looks after patient questions? If it's you and the timing is bad, reply with a month. If it's a no, reply \"no\" and I'll stop."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "reason": "Opens a seventh hotel in March",
+   "role": "person who runs the night desk",
+   "facts": [
+    {
+     "quote": "We open in Whitby in March. Every guest gets the same night desk.",
+     "source": "https://tidewell.example/news",
+     "date": "2026-12-11"
+    },
+    {
+     "quote": "Answer our guests at night by phone and chat.",
+     "source": "https://tidewell.example/careers",
+     "date": "2026-12-13"
+    }
+   ],
+   "emails": [
+    {
+     "subject": "your night desk in march",
+     "body": "Hi {first_name},\n\nYour news page says Whitby opens in March, with the same night desk for every guest. That's one more hotel asking it questions at night. We built a tool that answers the ones guests keep asking. Want to see it answer 10 of yours?"
+    },
+    {
+     "subject": "Re: your night desk in march",
+     "body": "Hi {first_name},\n\nHere's what the demo would show: 10 questions your guests really ask at night, each with the answer they'd get.\n\nI'd start with three: late arrival, parking, and breakfast times. If those are answered in chat, your night desk can stay on the phone. Which one does it hear most?"
+    },
+    {
+     "subject": "right person?",
+     "body": "Hi {first_name},\n\nI may be writing to the wrong person. Who looks after guest questions at night? If it's you and the timing is bad, reply with a month. If it's a no, reply \"no\" and I'll stop."
+    }
+   ]
+  }
+ ]
+}

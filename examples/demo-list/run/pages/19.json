@@ -1,0 +1,35 @@
+{
+ "pages": [
+  {
+   "url": "https://northgatelife.example/",
+   "text": "Northgate Life\nLife insurance since 1951.\nCareers\nFind an agent near you."
+  },
+  {
+   "url": "https://northgatelife.example/careers",
+   "text": "Careers at Northgate Life\n\nBuild your own agency with Northgate Life.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Service Representative (Remote)",
+   "date": "2026-12-21",
+   "url": "https://boards.greenhouse.io/northgatelife/jobs/4100",
+   "place": "Dallas",
+   "text": "This is a commission-only role. You are a 1099 contractor and sell our policies to union members."
+  },
+  {
+   "title": "Customer Service Representative (Remote)",
+   "date": "2026-12-21",
+   "url": "https://boards.greenhouse.io/northgatelife/jobs/4101",
+   "place": "Tampa",
+   "text": "This is a commission-only role. You are a 1099 contractor and sell our policies to union members."
+  },
+  {
+   "title": "Customer Service Representative (Remote)",
+   "date": "2026-12-21",
+   "url": "https://boards.greenhouse.io/northgatelife/jobs/4102",
+   "place": "Mobile",
+   "text": "This is a commission-only role. You are a 1099 contractor and sell our policies to union members."
+  }
+ ]
+}

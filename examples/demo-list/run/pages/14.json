@@ -1,0 +1,35 @@
+{
+ "pages": [
+  {
+   "url": "https://corvid.example/",
+   "text": "Corvid Systems | Payroll that adds up\nPayroll software.\nCareers\nPayroll for 40 to 400 people."
+  },
+  {
+   "url": "https://corvid.example/careers",
+   "text": "Careers at Corvid Systems\n\nJobs at Corvid.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support TEST 2 (Copy)",
+   "date": "2026-12-11",
+   "url": "https://boards.greenhouse.io/corvid/jobs/4100",
+   "place": "Leeds",
+   "text": "lorem ipsum"
+  },
+  {
+   "title": "TEST do not apply",
+   "date": "2026-12-11",
+   "url": "https://boards.greenhouse.io/corvid/jobs/4101",
+   "place": "Leeds",
+   "text": "test"
+  },
+  {
+   "title": "Standard, Hybrid, FTE (Copy)",
+   "date": "2026-12-10",
+   "url": "https://boards.greenhouse.io/corvid/jobs/4102",
+   "place": "Leeds",
+   "text": "test"
+  }
+ ]
+}

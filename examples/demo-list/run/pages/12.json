@@ -1,0 +1,21 @@
+{
+ "pages": [
+  {
+   "url": "https://mosswell.example/",
+   "text": "Mosswell Health | See a physio this week\nOnline physiotherapy.\nCareers About\nBook in two minutes."
+  },
+  {
+   "url": "https://mosswell.example/careers",
+   "text": "Careers at Mosswell Health\n\nWork with us.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Service Lead, Patients",
+   "date": "2026-12-04",
+   "url": "https://jobs.ashbyhq.com/mosswell/mosswell-0",
+   "place": "Dublin",
+   "text": "You lead the team that answers our patients before and after a session."
+  }
+ ]
+}

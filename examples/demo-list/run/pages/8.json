@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://quillbank.example/",
+   "text": "Quillbank | The bank account for freelancers\nInvoices, tax and one account.\nCareers Updates\nUsed by freelancers in 9 countries."
+  },
+  {
+   "url": "https://quillbank.example/careers",
+   "text": "Careers at Quillbank\n\nJoin us.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Associate",
+   "date": "2026-12-15",
+   "url": "https://jobs.lever.co/quillbank/quillbank-0",
+   "place": "Lisbon",
+   "text": "Help our customers when a payment gets stuck. You work the weekend queue."
+  },
+  {
+   "title": "Backend Engineer",
+   "date": "2026-12-01",
+   "url": "https://jobs.lever.co/quillbank/quillbank-1",
+   "place": "Remote",
+   "text": "Build our ledger."
+  }
+ ]
+}

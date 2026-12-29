@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://odalys.example/",
+   "text": "Odalys Travel | Small ship cruises\nCruises for 40 people.\nCareers\nNext sailing: March."
+  },
+  {
+   "url": "https://odalys.example/careers",
+   "text": "Careers at Odalys Travel\n\nWork on board.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Deck Officer",
+   "date": "2026-12-12",
+   "url": "https://jobs.lever.co/odalys/odalys-0",
+   "place": "Piraeus",
+   "text": "Keep our guests safe."
+  },
+  {
+   "title": "Head Chef",
+   "date": "2026-12-02",
+   "url": "https://jobs.lever.co/odalys/odalys-1",
+   "place": "Piraeus",
+   "text": "Cook for 40 of our guests."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "clean-my-leads",
+  "version": "1.0.1",
+  "description": "Finds the companies in your list that will never buy, with the sentence that gave them away. Then tells you who to write to first and drafts the emails. It never sends anything.",
+  "author": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "homepage": "https://github.com/agentictray/clean-my-leads",
+  "license": "MIT",
+  "keywords": [
+    "sales",
+    "leads",
+    "prospecting",
+    "lead-qualification",
+    "outbound",
+    "account-research",
+    "lead-scoring",
+    "cold-email",
+    "ai-agents"
+  ]
+}

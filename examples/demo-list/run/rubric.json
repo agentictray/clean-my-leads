@@ -1,0 +1,34 @@
+{
+ "lists": [
+  {
+   "name": "Budget",
+   "yes_no": true,
+   "questions": [
+    {
+     "id": "industry",
+     "ask": "Are they an online shop, a hotel or an app?"
+    },
+    {
+     "id": "size",
+     "ask": "Do they have 50 to 249 people?"
+    },
+    {
+     "id": "pays_ai",
+     "ask": "Do they already pay for AI?"
+    },
+    {
+     "id": "volume",
+     "ask": "Does someone there do the task 100 times a month or more?"
+    },
+    {
+     "id": "pays_out",
+     "ask": "Do they pay an outside company for it today?"
+    },
+    {
+     "id": "owner",
+     "ask": "Do you know which role runs it?"
+    }
+   ]
+  }
+ ]
+}

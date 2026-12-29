@@ -1,0 +1,21 @@
+{
+ "pages": [
+  {
+   "url": "https://brightcart.example/",
+   "text": "Brightcart | Groceries in an hour\nGroceries, fast.\nCareers\nOrder by 9 pm."
+  },
+  {
+   "url": "https://brightcart.example/careers",
+   "text": "Careers at Brightcart\n\nRide or pack with us.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Specialist",
+   "date": "2026-10-30",
+   "url": "https://boards.greenhouse.io/brightcart/jobs/4100",
+   "place": "Milan",
+   "text": "You help our customers when an order goes wrong."
+  }
+ ]
+}

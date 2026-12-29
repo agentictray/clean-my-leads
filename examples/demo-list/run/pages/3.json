@@ -1,0 +1,21 @@
+{
+ "pages": [
+  {
+   "url": "https://vantle.example/",
+   "text": "Vantle\n\nCareers\nSomething new is coming."
+  },
+  {
+   "url": "https://vantle.example/careers",
+   "text": "Careers at Vantle\n\nWe are hiring.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Agent",
+   "date": "2026-12-20",
+   "url": "https://boards.greenhouse.io/vantle/jobs/4100",
+   "place": "Remote",
+   "text": "Must have good written English and a quiet room."
+  }
+ ]
+}

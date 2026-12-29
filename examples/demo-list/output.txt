@@ -1,0 +1,170 @@
+### report
+
+  24 leads, 19 companies (2 more were the same company under another name). Write to 7.
+
+  WRITE     7  ███████████
+  WAIT      3  █████
+  UNSURE    2  ███
+  DROP      7  ███████████
+
+  Why the drops: hires for someone else 4, wrong company 1, sells what you sell 1, too old 1
+  Emails you don't send: 12 (9 to a DROP, 3 to a second person at the same company)
+
+  Write first
+  1. Fernhill Outdoor: They told customers in public that November answers took three days, and want it fixed before the January sale.
+  2. Crewdesk Staffing Cloud: One person answers their customers when payday goes wrong, and they're hiring the second.
+  3. Kestrel Games: They need people to answer players in nine languages, from Korean to Arabic.
+  4. Quillbank: Someone answers customers on the weekend queue when a payment gets stuck.
+  5. Bigplumb: Plumline is now part of Bigplumb, and someone answers customers at night and at weekends when a pipe bursts.
+  6. Tidewell Hotels: Hotel number seven opens in Whitby in March, with the same night desk for every guest.
+  7. Mosswell Health: A team answers patients before and after each session.
+
+  Look again later
+  - Brightcart: Newest ad: 30 Oct 2026, 59 days old. Look again on 2027-01-11
+  - Odalys Travel: The job is gone from their own board. Look again on 2027-01-11
+  - Corvid Systems: Every ad looks like a test, so there's no real job yet. Look again on 2027-01-11
+
+  Open these yourself before you throw them away
+  - Vantle: Their site says only "Something new is coming" and the ad never says who the job is for. Open their LinkedIn page or the full ad and look for what they sell.
+  - Ledgerly: Their site didn't open and there's no job board. Open ledgerly.example in a browser and see what they sell and who the support job is for.
+
+  run/write-now.csv      one row per company, best first
+  run/leads-checked.csv  your whole list, with the verdicts
+  run/report.html        the same, to read
+### rank
+
+  7 real leads, best first
+
+   1. Fernhill Outdoor             3 of 6  █████░░░░░  About 900 questions a week in winter. Head of operations. Online shop: boots, tents and packs, shipped  (only 50% known)
+   2. Mosswell Health              2 of 6  ███░░░░░░░  Answers 11,000 patients a month. Customer Service Lead  (only 33% known)
+   3. Crewdesk Staffing Cloud      1 of 6  ██░░░░░░░░  An app: rota and pay in one app  (tied)  (only 17% known)
+   4. Kestrel Games                1 of 6  ██░░░░░░░░  Answering players: nine open jobs for it and one million players  (tied)  (only 17% known)
+   5. Tidewell Hotels              1 of 6  ██░░░░░░░░  Six hotels on the coast  (tied)  (only 17% known)
+   6. Quillbank                    0 of 6  ░░░░░░░░░░  nothing found yet
+   7. Bigplumb                     0 of 6  ░░░░░░░░░░  nothing found yet
+
+  A question with no answer counts as zero, so nobody moves up on a guess.
+  Tied? The one with a budget title goes first, then the newest ad.
+  run/call-list.csv  saved
+  run/write-now.csv  now in this order
+### research
+
+  Fernhill Outdoor · fernhill.example · 28 Dec 2026
+  7 pages opened. 5 facts from 3 kinds of page. Enough to write to them.
+
+  1. They told customers, in public, that answers were too slow
+     10 Dec 2026 · "In November you waited three days for an answer. That is on us,"
+     https://fernhill.example/news
+     Probably means: Shoppers who don't hear back about a size buy somewhere else
+  2. They set themselves a deadline to fix it: the January sale
+     10 Dec 2026 · "We are fixing it before the January sale."
+     https://fernhill.example/news
+     Probably means: The sale brings the same pile of questions back within weeks, and the new hire may not have started
+  3. They're hiring someone to choose tools for exactly this
+     9 Dec 2026 · "Choose and run the tools that answer repeat questions about sizes and returns."
+     https://boards.greenhouse.io/fernhill/jobs/4101
+     Probably means: There's money for this. It also means the tool may not be picked until that person starts
+  4. They get about 900 questions a week in winter, by chat and email
+     18 Dec 2026 · "You answer our customers by chat and email. We get about 900 questions a week in winter."
+     https://boards.greenhouse.io/fernhill/jobs/4100
+     Probably means: They're adding a person to keep up
+  5. Their help page still promises an answer within 3 days, and says what people ask
+     on their site, no date · "We answer within 3 days. Most questions are about sizes and returns, so please look at the size chart first."
+     https://fernhill.example/help
+     Probably means: The size chart alone isn't stopping the questions
+
+  NOT FOUND
+  - The support tool they use today. Looked in: 3 job ads, help page, homepage. Got: no name anywhere
+  - How many people work there, or answer customers. Looked in: homepage, careers page, 3 job ads. Got: no number
+  - Whether they already pay for AI or an outside support team. Looked in: 3 job ads, news, help page. Got: nothing either way
+  - Customer reviews. Looked in: fernhill.example/reviews and links on their site. Got: no page. Review sites were not searched
+  - The date of the January sale. Looked in: news page, homepage. Got: only "January"
+
+  ASK THEM
+  1. What do you answer customers with today, and is the new Support Automation Manager picking its replacement?
+  2. Of the 900 questions a week, how many are about sizes, how many about returns?
+  3. What has to work before the January sale starts?
+
+  ONE GUESS (WEAK, only one way to get there. Never put it in an email)
+  More than 450 questions a week in winter are about sizes and returns
+  - about 900 a week, and their help page says "most" are about sizes and returns, so more than half
+
+  WHAT I'D DO
+  Write this week, before the sale. Talk about the three day wait and about sizes and returns. Aim at the head of operations, who owned the problem in public, before the new hire arrives with a favorite tool.
+
+  run/research/fernhill.html  the same, to read
+### ads --report
+
+  6 ads read. 2 HIGH, 4 WEAK, 0 NONE
+
+  WRITE NOW
+  - Fernhill Outdoor, Customer Support Specialist, 2026-12-18, and 1 more ad: "You answer our customers by chat and email. We get about 900 questions a week in winter."
+      second reason: Told customers that answers took three days, and promised a fix before the January sale (10 Dec 2026)
+      open with: About 900 questions a week land in chat and email in winter.
+
+  NOT YET
+  - Tidewell Hotels, Customer Service Agent, Night Desk, 2026-12-13: "Answer our guests at night by phone and chat." (they don't say your problem out loud)
+  - Kestrel Games, Customer Support - Korean, 2026-12-08: "Answer our players in Korean." (they don't say your problem out loud)
+  - Mosswell Health, Customer Service Lead, Patients, 2026-12-04: "You lead the team that answers our patients before and after a session." (they don't say your problem out loud)
+  - Brightcart, Customer Support Specialist, 2026-10-30: "You help our customers when an order goes wrong." (they don't say your problem out loud)
+
+  run/ads-read.csv  saved
+### emails
+
+  3 companies. 3 ready for you to read, 0 stopped. Nothing was sent.
+
+  WHY NOW: Told customers their answers are slow (1)
+
+    Fernhill Outdoor. Write to: head of operations
+
+    Day 0. Subject: your three day wait
+      Hi {first_name},
+      Your news page says customers waited three days for an answer in November, and you're fixing it before the January sale. Your help page says most ask about sizes and returns. We built a tool that answers those. Want to see it answer 10 of your real questions?
+
+    Day 3. Subject: Re: your three day wait
+      Hi {first_name},
+      Here's what the demo would show: 10 real questions from your customers, each with the answer they'd get.
+      I'd start with which size to order and how to send a pair back, because your help page says that's most of them. You get about 900 questions a week in winter, and the January sale is close. Which question would you put first?
+
+    Day 10. Subject: right person?
+      Hi {first_name},
+      I may be writing to the wrong person. Who looks after customer questions? If it's you and the timing is bad, reply with a month. If it's a no, reply "no" and I'll stop.
+
+  WHY NOW: Looking for someone to lead the team that answers patients (1)
+
+    Mosswell Health. Write to: person who runs patient support (the lead's job is open)
+
+    Day 0. Subject: questions before a session
+      Hi {first_name},
+      Your About page says you see 11,000 patients a month, and your team answers them before and after a session. My guess is they hear the same few questions all day. We built a tool that answers those. Want to see it answer 10 of them?
+
+    Day 3. Subject: Re: questions before a session
+      Hi {first_name},
+      Here's what the demo would show: 10 questions your patients really ask, each with the answer they'd get.
+      I'd start with three: how to book, how to move a session, and what to have ready before it. Anything about the injury itself would stay with your team. Which one does your team hear most?
+
+    Day 10. Subject: right person?
+      Hi {first_name},
+      I may be writing to the wrong person. Who looks after patient questions? If it's you and the timing is bad, reply with a month. If it's a no, reply "no" and I'll stop.
+
+  WHY NOW: Opens a seventh hotel in March (1)
+
+    Tidewell Hotels. Write to: person who runs the night desk
+
+    Day 0. Subject: your night desk in march
+      Hi {first_name},
+      Your news page says Whitby opens in March, with the same night desk for every guest. That's one more hotel asking it questions at night. We built a tool that answers the ones guests keep asking. Want to see it answer 10 of yours?
+
+    Day 3. Subject: Re: your night desk in march
+      Hi {first_name},
+      Here's what the demo would show: 10 questions your guests really ask at night, each with the answer they'd get.
+      I'd start with three: late arrival, parking, and breakfast times. If those are answered in chat, your night desk can stay on the phone. Which one does it hear most?
+
+    Day 10. Subject: right person?
+      Hi {first_name},
+      I may be writing to the wrong person. Who looks after guest questions at night? If it's you and the timing is bad, reply with a month. If it's a no, reply "no" and I'll stop.
+
+  The address is the first person your list has at each company. Check it's the right one: "write_to" is who should get it.
+
+  run/first-emails.html  to read them
+  run/first-emails.csv   to load in your own email tool

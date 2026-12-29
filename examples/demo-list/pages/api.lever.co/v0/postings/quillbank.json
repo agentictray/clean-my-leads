@@ -1,0 +1,24 @@
+[
+ {
+  "id": "quillbank-0",
+  "text": "Customer Support Associate",
+  "createdAt": 1797325200000,
+  "hostedUrl": "https://jobs.lever.co/quillbank/quillbank-0",
+  "categories": {
+   "location": "Lisbon",
+   "team": "Support"
+  },
+  "descriptionPlain": "Help our customers when a payment gets stuck. You work the weekend queue."
+ },
+ {
+  "id": "quillbank-1",
+  "text": "Backend Engineer",
+  "createdAt": 1796115600000,
+  "hostedUrl": "https://jobs.lever.co/quillbank/quillbank-1",
+  "categories": {
+   "location": "Remote",
+   "team": "Support"
+  },
+  "descriptionPlain": "Build our ledger."
+ }
+]

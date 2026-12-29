@@ -1,0 +1,14 @@
+{
+  "name": "clean-my-leads",
+  "owner": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "plugins": [
+    {
+      "name": "clean-my-leads",
+      "source": "./",
+      "description": "Finds the companies in your list that will never buy, then writes the first email to the real ones."
+    }
+  ]
+}

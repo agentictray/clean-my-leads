@@ -1,0 +1,21 @@
+{
+ "pages": [
+  {
+   "url": "https://helperhive.example/",
+   "text": "HelperHive | Your team in Manila\nRemote help for busy founders.\nCareers\nHire a virtual assistant for 9 dollars an hour."
+  },
+  {
+   "url": "https://helperhive.example/careers",
+   "text": "Careers at HelperHive\n\nJoin the hive.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Specialist (Remote)",
+   "date": "2026-12-26",
+   "url": "https://boards.greenhouse.io/helperhive/jobs/4100",
+   "place": "Manila",
+   "text": "You will work full time for one of our US clients, using their tools and their name."
+  }
+ ]
+}

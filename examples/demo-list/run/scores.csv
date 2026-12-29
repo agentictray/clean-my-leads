@@ -1,0 +1,43 @@
+id,company,list,question,score,why,quote,source,date
+5,Fernhill Outdoor,Budget,industry,yes,"Online shop: boots, tents and packs, shipped","Boots, tents and packs",https://fernhill.example/,2026-12-28
+5,Fernhill Outdoor,Budget,size,?,,,,
+5,Fernhill Outdoor,Budget,pays_ai,?,,,,
+5,Fernhill Outdoor,Budget,volume,yes,About 900 questions a week in winter,We get about 900 questions a week in winter.,https://boards.greenhouse.io/fernhill/jobs/4100,2026-12-18
+5,Fernhill Outdoor,Budget,pays_out,?,,,,
+5,Fernhill Outdoor,Budget,owner,yes,Head of operations,says our head of operations,https://fernhill.example/news,2026-12-10
+6,Crewdesk Staffing Cloud,Budget,industry,yes,An app: rota and pay in one app,Rota and pay in one app.,https://crewdesk.example/,2026-12-28
+6,Crewdesk Staffing Cloud,Budget,size,?,,,,
+6,Crewdesk Staffing Cloud,Budget,pays_ai,?,,,,
+6,Crewdesk Staffing Cloud,Budget,volume,?,,,,
+6,Crewdesk Staffing Cloud,Budget,pays_out,?,,,,
+6,Crewdesk Staffing Cloud,Budget,owner,?,,,,
+11,Kestrel Games,Budget,industry,?,,,,
+11,Kestrel Games,Budget,size,?,,,,
+11,Kestrel Games,Budget,pays_ai,?,,,,
+11,Kestrel Games,Budget,volume,yes,Answering players: nine open jobs for it and one million players,Hollow Tide passed one million players in nine languages this week.,https://kestrelgames.example/news,2026-12-17
+11,Kestrel Games,Budget,pays_out,?,,,,
+11,Kestrel Games,Budget,owner,?,,,,
+8,Quillbank,Budget,industry,?,,,,
+8,Quillbank,Budget,size,?,,,,
+8,Quillbank,Budget,pays_ai,?,,,,
+8,Quillbank,Budget,volume,?,,,,
+8,Quillbank,Budget,pays_out,?,,,,
+8,Quillbank,Budget,owner,?,,,,
+9,Bigplumb,Budget,industry,?,,,,
+9,Bigplumb,Budget,size,?,,,,
+9,Bigplumb,Budget,pays_ai,?,,,,
+9,Bigplumb,Budget,volume,?,,,,
+9,Bigplumb,Budget,pays_out,?,,,,
+9,Bigplumb,Budget,owner,?,,,,
+10,Tidewell Hotels,Budget,industry,yes,Six hotels on the coast,Six hotels on the coast.,https://tidewell.example/,2026-12-28
+10,Tidewell Hotels,Budget,size,?,,,,
+10,Tidewell Hotels,Budget,pays_ai,?,,,,
+10,Tidewell Hotels,Budget,volume,?,,,,
+10,Tidewell Hotels,Budget,pays_out,?,,,,
+10,Tidewell Hotels,Budget,owner,?,,,,
+12,Mosswell Health,Budget,industry,?,,,,
+12,Mosswell Health,Budget,size,?,,,,
+12,Mosswell Health,Budget,pays_ai,?,,,,
+12,Mosswell Health,Budget,volume,yes,"Answers 11,000 patients a month","We have 42 physios and see 11,000 patients a month.",https://mosswell.example/about,2026-12-28
+12,Mosswell Health,Budget,pays_out,?,,,,
+12,Mosswell Health,Budget,owner,yes,Customer Service Lead,You lead the team that answers our patients before and after a session.,https://jobs.ashbyhq.com/mosswell/mosswell-0,2026-12-04

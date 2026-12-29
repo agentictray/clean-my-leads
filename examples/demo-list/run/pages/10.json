@@ -1,0 +1,22 @@
+{
+ "pages": [
+  {
+   "url": "https://tidewell.example/",
+   "text": "Tidewell Hotels | Rooms by the sea\nSix hotels on the coast.\nCareers News\nBook direct."
+  },
+  {
+   "url": "https://tidewell.example/careers",
+   "text": "Careers at Tidewell Hotels\n\nNight desk, Brighton."
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Service Agent, Night Desk",
+   "date": "2026-12-13",
+   "url": "https://tidewell.example/careers",
+   "place": "",
+   "text": "Answer our guests at night by phone and chat.",
+   "for": "Tidewell Hotels"
+  }
+ ]
+}

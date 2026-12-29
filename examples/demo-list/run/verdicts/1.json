@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "hires_for": "itself",
+  "quote": "You help our customers when an order goes wrong.",
+  "source": "https://boards.greenhouse.io/brightcart/jobs/4100",
+  "open_with": "Their support ad is about helping customers when an order goes wrong, and orders close at 9 pm."
+ },
+ {
+  "id": 2,
+  "wrong_company": true,
+  "quote": "Juno Talent finds support staff for brands across Europe. You join our talent marketplace.",
+  "source": "https://jobs.lever.co/junotalent/junotalent-0"
+ },
+ {
+  "id": 3,
+  "hires_for": "unsure",
+  "missing": "Their site says only \"Something new is coming\" and the ad never says who the job is for. Open their LinkedIn page or the full ad and look for what they sell."
+ },
+ {
+  "id": 4,
+  "hires_for": "itself",
+  "rival": true,
+  "quote": "An AI agent for customer support.",
+  "source": "https://talkwell.example/"
+ },
+ {
+  "id": 5,
+  "hires_for": "itself",
+  "quote": "You answer our customers by chat and email.",
+  "source": "https://boards.greenhouse.io/fernhill/jobs/4100",
+  "open_with": "They told customers in public that November answers took three days, and want it fixed before the January sale.",
+  "open_from": "https://fernhill.example/news"
+ },
+ {
+  "id": 6,
+  "hires_for": "itself",
+  "quote": "You answer our customers when payday goes wrong.",
+  "source": "https://jobs.ashbyhq.com/crewdesk/crewdesk-0",
+  "open_with": "One person answers their customers when payday goes wrong, and they're hiring the second."
+ },
+ {
+  "id": 7,
+  "hires_for": "unsure",
+  "missing": "Their site didn't open and there's no job board. Open ledgerly.example in a browser and see what they sell and who the support job is for."
+ },
+ {
+  "id": 8,
+  "hires_for": "itself",
+  "quote": "Help our customers when a payment gets stuck.",
+  "source": "https://jobs.lever.co/quillbank/quillbank-0",
+  "open_with": "Someone answers customers on the weekend queue when a payment gets stuck."
+ },
+ {
+  "id": 9,
+  "hires_for": "itself",
+  "quote": "Answer our customers when a pipe bursts.",
+  "source": "https://boards.greenhouse.io/bigplumb/jobs/4100",
+  "open_with": "Plumline is now part of Bigplumb, and someone answers customers at night and at weekends when a pipe bursts.",
+  "new_name": "Bigplumb"
+ },
+ {
+  "id": 10,
+  "hires_for": "itself",
+  "quote": "Answer our guests at night by phone and chat.",
+  "source": "https://tidewell.example/careers",
+  "open_with": "Hotel number seven opens in Whitby in March, with the same night desk for every guest.",
+  "open_from": "https://tidewell.example/news"
+ },
+ {
+  "id": 11,
+  "hires_for": "itself",
+  "quote": "Answer our players in Korean.",
+  "source": "https://jobs.ashbyhq.com/kestrelgames/kestrelgames-0",
+  "open_with": "They need people to answer players in nine languages, from Korean to Arabic."
+ },
+ {
+  "id": 12,
+  "hires_for": "itself",
+  "quote": "You lead the team that answers our patients before and after a session.",
+  "source": "https://jobs.ashbyhq.com/mosswell/mosswell-0",
+  "open_with": "A team answers patients before and after each session."
+ },
+ {
+  "id": 13,
+  "hires_for": "itself",
+  "quote": "Cook for 40 of our guests.",
+  "source": "https://jobs.lever.co/odalys/odalys-1"
+ },
+ {
+  "id": 15,
+  "hires_for": "others",
+  "quote": "Our client, a home security brand, is looking for a support rep.",
+  "source": "https://jobs.lever.co/peakline/peakline-0"
+ },
+ {
+  "id": 16,
+  "hires_for": "others",
+  "quote": "You will work full time for one of our US clients, using their tools and their name.",
+  "source": "https://boards.greenhouse.io/helperhive/jobs/4100"
+ },
+ {
+  "id": 17,
+  "hires_for": "others",
+  "quote": "You answer calls for one of our retail clients.",
+  "source": "https://jobs.lever.co/oakridge/oakridge-0"
+ },
+ {
+  "id": 18,
+  "same_as": 19
+ },
+ {
+  "id": 19,
+  "hires_for": "others",
+  "quote": "This is a commission-only role. You are a 1099 contractor and sell our policies to union members.",
+  "source": "https://boards.greenhouse.io/northgatelife/jobs/4100"
+ },
+ {
+  "id": 20,
+  "same_as": 19
+ }
+]

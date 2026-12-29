@@ -1,0 +1,24 @@
+[
+ {
+  "id": "odalys-0",
+  "text": "Deck Officer",
+  "createdAt": 1797066000000,
+  "hostedUrl": "https://jobs.lever.co/odalys/odalys-0",
+  "categories": {
+   "location": "Piraeus",
+   "team": "Support"
+  },
+  "descriptionPlain": "Keep our guests safe."
+ },
+ {
+  "id": "odalys-1",
+  "text": "Head Chef",
+  "createdAt": 1796202000000,
+  "hostedUrl": "https://jobs.lever.co/odalys/odalys-1",
+  "categories": {
+   "location": "Piraeus",
+   "team": "Support"
+  },
+  "descriptionPlain": "Cook for 40 of our guests."
+ }
+]

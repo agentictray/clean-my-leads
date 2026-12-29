@@ -1,0 +1,21 @@
+{
+ "pages": [
+  {
+   "url": "https://talkwell.example/",
+   "text": "Talkwell | AI that answers your customers\nAn AI agent for customer support.\nCareers\nTalkwell answers 24 hours a day in 30 languages."
+  },
+  {
+   "url": "https://talkwell.example/careers",
+   "text": "Careers at Talkwell\n\nBuild it with us.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Engineer",
+   "date": "2026-12-19",
+   "url": "https://jobs.ashbyhq.com/talkwell/talkwell-0",
+   "place": "Berlin",
+   "text": "Help our customers launch their Talkwell agent."
+  }
+ ]
+}

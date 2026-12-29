@@ -1,0 +1,28 @@
+﻿reason,company,write_to,first_name,email,their_job,day_0_subject,day_0,day_3_subject,day_3,day_10_subject,day_10,proof
+Told customers their answers are slow,Fernhill Outdoor,head of operations,Leo,leo.marsh@fernhill.example,,your three day wait,"Hi Leo,
+
+Your news page says customers waited three days for an answer in November, and you're fixing it before the January sale. Your help page says most ask about sizes and returns. We built a tool that answers those. Want to see it answer 10 of your real questions?",Re: your three day wait,"Hi Leo,
+
+Here's what the demo would show: 10 real questions from your customers, each with the answer they'd get.
+
+I'd start with which size to order and how to send a pair back, because your help page says that's most of them. You get about 900 questions a week in winter, and the January sale is close. Which question would you put first?",right person?,"Hi Leo,
+
+I may be writing to the wrong person. Who looks after customer questions? If it's you and the timing is bad, reply with a month. If it's a no, reply ""no"" and I'll stop.",https://fernhill.example/news | https://fernhill.example/news | https://fernhill.example/help | https://boards.greenhouse.io/fernhill/jobs/4100
+Looking for someone to lead the team that answers patients,Mosswell Health,person who runs patient support (the lead's job is open),Zoe,zoe.park@mosswell.example,,questions before a session,"Hi Zoe,
+
+Your About page says you see 11,000 patients a month, and your team answers them before and after a session. My guess is they hear the same few questions all day. We built a tool that answers those. Want to see it answer 10 of them?",Re: questions before a session,"Hi Zoe,
+
+Here's what the demo would show: 10 questions your patients really ask, each with the answer they'd get.
+
+I'd start with three: how to book, how to move a session, and what to have ready before it. Anything about the injury itself would stay with your team. Which one does your team hear most?",right person?,"Hi Zoe,
+
+I may be writing to the wrong person. Who looks after patient questions? If it's you and the timing is bad, reply with a month. If it's a no, reply ""no"" and I'll stop.",https://jobs.ashbyhq.com/mosswell/mosswell-0 | https://mosswell.example/about
+Opens a seventh hotel in March,Tidewell Hotels,person who runs the night desk,Amy,amy.shaw@tidewell.example,,your night desk in march,"Hi Amy,
+
+Your news page says Whitby opens in March, with the same night desk for every guest. That's one more hotel asking it questions at night. We built a tool that answers the ones guests keep asking. Want to see it answer 10 of yours?",Re: your night desk in march,"Hi Amy,
+
+Here's what the demo would show: 10 questions your guests really ask at night, each with the answer they'd get.
+
+I'd start with three: late arrival, parking, and breakfast times. If those are answered in chat, your night desk can stay on the phone. Which one does it hear most?",right person?,"Hi Amy,
+
+I may be writing to the wrong person. Who looks after guest questions at night? If it's you and the timing is bad, reply with a month. If it's a no, reply ""no"" and I'll stop.",https://tidewell.example/news | https://tidewell.example/careers

@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "id": 4100,
+   "title": "Customer Service Associate",
+   "first_published": "2017-09-05T09:00:00-05:00",
+   "updated_at": "2017-09-05T09:00:00-05:00",
+   "absolute_url": "https://boards.greenhouse.io/harrowfinch/jobs/4100",
+   "location": {
+    "name": "Derby"
+   },
+   "content": "&lt;p&gt;Welcome our customers at the service desk.&lt;/p&gt;"
+  },
+  {
+   "id": 4101,
+   "title": "Stock Associate",
+   "first_published": "2017-08-14T09:00:00-05:00",
+   "updated_at": "2017-08-14T09:00:00-05:00",
+   "absolute_url": "https://boards.greenhouse.io/harrowfinch/jobs/4101",
+   "location": {
+    "name": "Derby"
+   },
+   "content": "&lt;p&gt;Keep our store full.&lt;/p&gt;"
+  }
+ ]
+}

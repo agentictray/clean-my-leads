@@ -1,0 +1,532 @@
+{
+ "version": "1.0.0",
+ "list": "leads.csv",
+ "delimiter": ",",
+ "today": "2026-12-28",
+ "signal": "jobs",
+ "sell": "Botly, a tool that answers the questions online shops, hotels and apps get over and over",
+ "jobs": [
+  "customer support",
+  "customer service"
+ ],
+ "problem": [
+  "support automation"
+ ],
+ "rows": 24,
+ "no_company": [],
+ "companies": [
+  {
+   "id": 1,
+   "name": "Brightcart",
+   "other_names": [],
+   "domain": "brightcart.example",
+   "host": "brightcart.example",
+   "boards": [
+    "https://boards.greenhouse.io/brightcart"
+   ],
+   "rows": [
+    14
+   ],
+   "flags": [],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Specialist"
+   ],
+   "newest": "2026-12-22",
+   "maybe_same": []
+  },
+  {
+   "id": 2,
+   "name": "Juno",
+   "other_names": [],
+   "domain": "junobilling.example",
+   "host": "junobilling.example",
+   "boards": [
+    "https://jobs.lever.co/junotalent"
+   ],
+   "rows": [
+    11
+   ],
+   "flags": [],
+   "ads": 7,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Agent"
+   ],
+   "newest": "2026-12-22",
+   "maybe_same": []
+  },
+  {
+   "id": 3,
+   "name": "Vantle",
+   "other_names": [],
+   "domain": "vantle.example",
+   "host": "vantle.example",
+   "boards": [
+    "https://boards.greenhouse.io/vantle"
+   ],
+   "rows": [
+    22
+   ],
+   "flags": [],
+   "ads": 2,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Agent"
+   ],
+   "newest": "2026-12-20",
+   "maybe_same": []
+  },
+  {
+   "id": 4,
+   "name": "Talkwell",
+   "other_names": [],
+   "domain": "talkwell.example",
+   "host": "talkwell.example",
+   "boards": [
+    "https://jobs.ashbyhq.com/talkwell"
+   ],
+   "rows": [
+    15
+   ],
+   "flags": [],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Engineer"
+   ],
+   "newest": "2026-12-19",
+   "maybe_same": []
+  },
+  {
+   "id": 5,
+   "name": "Fernhill Outdoor",
+   "other_names": [
+    "Fernhill Outdoor Ltd."
+   ],
+   "domain": "fernhill.example",
+   "host": "www.fernhill.example",
+   "boards": [
+    "https://boards.greenhouse.io/fernhill"
+   ],
+   "rows": [
+    5,
+    6
+   ],
+   "flags": [],
+   "ads": 2,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Specialist",
+    "Support Automation Manager"
+   ],
+   "newest": "2026-12-18",
+   "maybe_same": []
+  },
+  {
+   "id": 6,
+   "name": "Crewdesk Staffing Cloud",
+   "other_names": [],
+   "domain": "crewdesk.example",
+   "host": "crewdesk.example",
+   "boards": [
+    "https://jobs.ashbyhq.com/crewdesk"
+   ],
+   "rows": [
+    21
+   ],
+   "flags": [],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Specialist"
+   ],
+   "newest": "2026-12-17",
+   "maybe_same": []
+  },
+  {
+   "id": 7,
+   "name": "Ledgerly",
+   "other_names": [],
+   "domain": "ledgerly.example",
+   "host": "ledgerly.example",
+   "boards": [],
+   "rows": [
+    18
+   ],
+   "flags": [],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Specialist"
+   ],
+   "newest": "2026-12-16",
+   "maybe_same": []
+  },
+  {
+   "id": 8,
+   "name": "Quillbank",
+   "other_names": [],
+   "domain": "quillbank.example",
+   "host": "quillbank.example",
+   "boards": [
+    "https://jobs.lever.co/quillbank"
+   ],
+   "rows": [
+    7,
+    8,
+    9
+   ],
+   "flags": [
+    {
+     "code": "email_domain",
+     "text": "Website is quillbank.example but an email is at mail.example. Same group, old name or wrong company?"
+    }
+   ],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Associate"
+   ],
+   "newest": "2026-12-15",
+   "maybe_same": []
+  },
+  {
+   "id": 9,
+   "name": "Plumline",
+   "other_names": [],
+   "domain": "plumline.example",
+   "host": "plumline.example",
+   "boards": [],
+   "rows": [
+    19
+   ],
+   "flags": [],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Service Agent"
+   ],
+   "newest": "2026-12-14",
+   "maybe_same": []
+  },
+  {
+   "id": 10,
+   "name": "Tidewell Hotels",
+   "other_names": [],
+   "domain": "tidewell.example",
+   "host": "tidewell.example",
+   "boards": [],
+   "rows": [
+    23
+   ],
+   "flags": [],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Service Agent, Night Desk"
+   ],
+   "newest": "2026-12-13",
+   "maybe_same": []
+  },
+  {
+   "id": 11,
+   "name": "Kestrel Games",
+   "other_names": [],
+   "domain": "kestrelgames.example",
+   "host": "kestrelgames.example",
+   "boards": [
+    "https://jobs.ashbyhq.com/kestrelgames"
+   ],
+   "rows": [
+    17
+   ],
+   "flags": [],
+   "ads": 9,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support - Korean"
+   ],
+   "newest": "2026-12-08",
+   "maybe_same": []
+  },
+  {
+   "id": 12,
+   "name": "Mosswell Health",
+   "other_names": [],
+   "domain": "mosswell.example",
+   "host": "mosswell.example",
+   "boards": [
+    "https://jobs.ashbyhq.com/mosswell"
+   ],
+   "rows": [
+    10
+   ],
+   "flags": [],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Service Lead, Patients"
+   ],
+   "newest": "2026-12-04",
+   "maybe_same": []
+  },
+  {
+   "id": 13,
+   "name": "Odalys Travel",
+   "other_names": [],
+   "domain": "odalys.example",
+   "host": "odalys.example",
+   "boards": [
+    "https://jobs.lever.co/odalys"
+   ],
+   "rows": [
+    16
+   ],
+   "flags": [],
+   "ads": 1,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Agent"
+   ],
+   "newest": "2026-12-01",
+   "maybe_same": []
+  },
+  {
+   "id": 14,
+   "name": "Corvid Systems",
+   "other_names": [],
+   "domain": "corvid.example",
+   "host": "corvid.example",
+   "boards": [
+    "https://boards.greenhouse.io/corvid"
+   ],
+   "rows": [
+    12
+   ],
+   "flags": [
+    {
+     "code": "only_tests",
+     "text": "Every ad in your list looks like a test."
+    }
+   ],
+   "ads": 3,
+   "test_ads": [
+    "Customer Support TEST 2 (Copy)"
+   ],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [],
+   "newest": null,
+   "maybe_same": []
+  },
+  {
+   "id": 15,
+   "name": "Peakline",
+   "other_names": [],
+   "domain": "peakline.example",
+   "host": "peakline.example",
+   "boards": [
+    "https://jobs.lever.co/peakline"
+   ],
+   "rows": [
+    0
+   ],
+   "flags": [],
+   "ads": 146,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Representative"
+   ],
+   "newest": "2026-12-27",
+   "maybe_same": []
+  },
+  {
+   "id": 16,
+   "name": "HelperHive",
+   "other_names": [],
+   "domain": "helperhive.example",
+   "host": "helperhive.example",
+   "boards": [
+    "https://boards.greenhouse.io/helperhive"
+   ],
+   "rows": [
+    4
+   ],
+   "flags": [],
+   "ads": 56,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Support Specialist (Remote)"
+   ],
+   "newest": "2026-12-26",
+   "maybe_same": []
+  },
+  {
+   "id": 17,
+   "name": "Oakridge Contact Services",
+   "other_names": [],
+   "domain": "oakridge.example",
+   "host": "oakridge.example",
+   "boards": [
+    "https://jobs.lever.co/oakridge"
+   ],
+   "rows": [
+    20
+   ],
+   "flags": [],
+   "ads": 24,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Service Advisor"
+   ],
+   "newest": "2026-12-23",
+   "maybe_same": []
+  },
+  {
+   "id": 18,
+   "name": "Northgate Life - Dallas Agency",
+   "other_names": [],
+   "domain": "northgate-dallas.example",
+   "host": "northgate-dallas.example",
+   "boards": [],
+   "rows": [
+    2
+   ],
+   "flags": [
+    {
+     "code": "maybe_same",
+     "text": "May be the same company as [19] Northgate Life Insurance Company, [20] Northgate Life AO Tampa."
+    }
+   ],
+   "maybe_same": [
+    19,
+    20
+   ],
+   "ads": 36,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Service Representative (Remote)"
+   ],
+   "newest": "2026-12-21"
+  },
+  {
+   "id": 19,
+   "name": "Northgate Life Insurance Company",
+   "other_names": [],
+   "domain": "northgatelife.example",
+   "host": "northgatelife.example",
+   "boards": [
+    "https://boards.greenhouse.io/northgatelife"
+   ],
+   "rows": [
+    1
+   ],
+   "flags": [
+    {
+     "code": "maybe_same",
+     "text": "May be the same company as [18] Northgate Life - Dallas Agency, [20] Northgate Life AO Tampa."
+    }
+   ],
+   "maybe_same": [
+    18,
+    20
+   ],
+   "ads": 121,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Service Representative (Remote)"
+   ],
+   "newest": "2026-12-21"
+  },
+  {
+   "id": 20,
+   "name": "Northgate Life AO Tampa",
+   "other_names": [],
+   "domain": "northgate-tampa.example",
+   "host": "northgate-tampa.example",
+   "boards": [],
+   "rows": [
+    3
+   ],
+   "flags": [
+    {
+     "code": "maybe_same",
+     "text": "May be the same company as [19] Northgate Life Insurance Company, [18] Northgate Life - Dallas Agency."
+    }
+   ],
+   "maybe_same": [
+    19,
+    18
+   ],
+   "ads": 12,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Service Representative (Remote)"
+   ],
+   "newest": "2026-12-19"
+  },
+  {
+   "id": 21,
+   "name": "Harrow & Finch",
+   "other_names": [],
+   "domain": "harrowfinch.example",
+   "host": "harrowfinch.example",
+   "boards": [
+    "https://boards.greenhouse.io/harrowfinch"
+   ],
+   "rows": [
+    13
+   ],
+   "flags": [],
+   "ads": 399,
+   "test_ads": [],
+   "look_ads": [],
+   "pool_ads": [],
+   "titles": [
+    "Customer Service Associate"
+   ],
+   "newest": null,
+   "maybe_same": []
+  }
+ ]
+}

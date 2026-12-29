@@ -1,0 +1,37 @@
+{
+ "jobs": [
+  {
+   "id": 4100,
+   "title": "Customer Support Specialist",
+   "first_published": "2026-12-18T09:00:00-05:00",
+   "updated_at": "2026-12-20T09:00:00-05:00",
+   "absolute_url": "https://boards.greenhouse.io/fernhill/jobs/4100",
+   "location": {
+    "name": "Leeds"
+   },
+   "content": "&lt;p&gt;You answer our customers by chat and email. We get about 900 questions a week in winter.&lt;/p&gt;"
+  },
+  {
+   "id": 4101,
+   "title": "Support Automation Manager",
+   "first_published": "2026-12-09T09:00:00-05:00",
+   "updated_at": "2026-12-09T09:00:00-05:00",
+   "absolute_url": "https://boards.greenhouse.io/fernhill/jobs/4101",
+   "location": {
+    "name": "Leeds"
+   },
+   "content": "&lt;p&gt;Choose and run the tools that answer repeat questions about sizes and returns.&lt;/p&gt;"
+  },
+  {
+   "id": 4102,
+   "title": "Warehouse Lead",
+   "first_published": "2026-11-20T09:00:00-05:00",
+   "updated_at": "2026-11-20T09:00:00-05:00",
+   "absolute_url": "https://boards.greenhouse.io/fernhill/jobs/4102",
+   "location": {
+    "name": "Leeds"
+   },
+   "content": "&lt;p&gt;Run the evening shift in our warehouse.&lt;/p&gt;"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"company":"Fernhill Outdoor","website":"fernhill.example","pages_opened":7,
+"facts":[
+{"fact":"They told customers, in public, that answers were too slow","quote":"In November you waited three days for an answer. That is on us,","source":"https://fernhill.example/news","date":"2026-12-10","kind":"news","own_words":true,"problem":"Shoppers who don't hear back about a size buy somewhere else"},
+{"fact":"They set themselves a deadline to fix it: the January sale","quote":"We are fixing it before the January sale.","source":"https://fernhill.example/news","date":"2026-12-10","kind":"news","problem":"The sale brings the same pile of questions back within weeks, and the new hire may not have started"},
+{"fact":"They're hiring someone to choose tools for exactly this","quote":"Choose and run the tools that answer repeat questions about sizes and returns.","source":"https://boards.greenhouse.io/fernhill/jobs/4101","date":"2026-12-09","kind":"job ad","problem":"There's money for this. It also means the tool may not be picked until that person starts"},
+{"fact":"They get about 900 questions a week in winter, by chat and email","quote":"You answer our customers by chat and email. We get about 900 questions a week in winter.","source":"https://boards.greenhouse.io/fernhill/jobs/4100","date":"2026-12-18","kind":"job ad","problem":"They're adding a person to keep up"},
+{"fact":"Their help page still promises an answer within 3 days, and says what people ask","quote":"We answer within 3 days. Most questions are about sizes and returns, so please look at the size chart first.","source":"https://fernhill.example/help","date":"live","kind":"help","problem":"The size chart alone isn't stopping the questions"}
+],
+"not_found":[
+{"looked_for":"The support tool they use today","where":"3 job ads, help page, homepage","result":"no name anywhere"},
+{"looked_for":"How many people work there, or answer customers","where":"homepage, careers page, 3 job ads","result":"no number"},
+{"looked_for":"Whether they already pay for AI or an outside support team","where":"3 job ads, news, help page","result":"nothing either way"},
+{"looked_for":"Customer reviews","where":"fernhill.example/reviews and links on their site","result":"no page. Review sites were not searched"},
+{"looked_for":"The date of the January sale","where":"news page, homepage","result":"only \"January\""}
+],
+"questions":["What do you answer customers with today, and is the new Support Automation Manager picking its replacement?","Of the 900 questions a week, how many are about sizes, how many about returns?","What has to work before the January sale starts?"],
+"guess":{"text":"More than 450 questions a week in winter are about sizes and returns","math":["about 900 a week, and their help page says \"most\" are about sizes and returns, so more than half"]},
+"opinion":"Write this week, before the sale. Talk about the three day wait and about sizes and returns. Aim at the head of operations, who owned the problem in public, before the new hire arrives with a favorite tool."}

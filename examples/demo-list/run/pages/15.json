@@ -1,0 +1,84 @@
+{
+ "pages": [
+  {
+   "url": "https://peakline.example/",
+   "text": "Peakline | People who get things done\nStaff for growing companies.\nCareers\nWe match companies with support and sales talent in 48 hours."
+  },
+  {
+   "url": "https://peakline.example/careers",
+   "text": "Careers at Peakline\n\nOpen jobs.\nSee open jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-0",
+   "place": "Austin",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-1",
+   "place": "Tampa",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-2",
+   "place": "Boise",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-3",
+   "place": "Reno",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-4",
+   "place": "Omaha",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-5",
+   "place": "Tulsa",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-6",
+   "place": "Fresno",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-7",
+   "place": "Dayton",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-8",
+   "place": "Mesa",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  },
+  {
+   "title": "Customer Support Representative",
+   "date": "2026-12-27",
+   "url": "https://jobs.lever.co/peakline/peakline-9",
+   "place": "Akron",
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them."
+  }
+ ]
+}

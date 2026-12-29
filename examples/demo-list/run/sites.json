@@ -1,0 +1,813 @@
+[
+ {
+  "id": 1,
+  "flags": [],
+  "pages": [
+   "https://brightcart.example/",
+   "https://brightcart.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "greenhouse",
+   "url": "https://boards.greenhouse.io/brightcart",
+   "linked": true,
+   "read": true
+  },
+  "about": "Brightcart | Groceries in an hour | Groceries, fast.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-10-30",
+  "newest_any": "2026-10-30",
+  "match_titles": [
+   "Customer Support Specialist"
+  ],
+  "ad": {
+   "text": "You help our customers when an order goes wrong.",
+   "url": "https://boards.greenhouse.io/brightcart/jobs/4100"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "You help our customers when an order goes wrong.",
+    "url": "https://boards.greenhouse.io/brightcart/jobs/4100"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 2,
+  "flags": [
+   {
+    "code": "other_board",
+    "text": "Your list points to https://jobs.lever.co/junotalent, their site links to https://jobs.ashbyhq.com/junobilling. The ad may come from a namesake."
+   }
+  ],
+  "pages": [
+   "https://junobilling.example/",
+   "https://junobilling.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "ashby",
+   "url": "https://jobs.ashbyhq.com/junobilling",
+   "linked": true,
+   "read": true
+  },
+  "about": "Juno | Billing for clinics | Send clinic bills in one click.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 0
+  },
+  "newest_match": null,
+  "newest_any": "2026-12-10",
+  "match_titles": [],
+  "ad": null,
+  "hot": [],
+  "others": [
+   {
+    "quote": "You join our talent marketplace.",
+    "url": "https://jobs.lever.co/junotalent/junotalent-0"
+   }
+  ],
+  "itself": [],
+  "namesake": [
+   {
+    "title": "Customer Support Agent",
+    "url": "https://jobs.lever.co/junotalent/junotalent-0"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "flags": [],
+  "pages": [
+   "https://vantle.example/",
+   "https://vantle.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "greenhouse",
+   "url": "https://boards.greenhouse.io/vantle",
+   "linked": true,
+   "read": true
+  },
+  "about": "Vantle",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-20",
+  "newest_any": "2026-12-20",
+  "match_titles": [
+   "Customer Support Agent"
+  ],
+  "ad": {
+   "text": "Must have good written English and a quiet room.",
+   "url": "https://boards.greenhouse.io/vantle/jobs/4100"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 4,
+  "flags": [],
+  "pages": [
+   "https://talkwell.example/",
+   "https://talkwell.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "ashby",
+   "url": "https://jobs.ashbyhq.com/talkwell",
+   "linked": true,
+   "read": true
+  },
+  "about": "Talkwell | AI that answers your customers | An AI agent for customer support.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-19",
+  "newest_any": "2026-12-19",
+  "match_titles": [
+   "Customer Support Engineer"
+  ],
+  "ad": {
+   "text": "Help our customers launch their Talkwell agent.",
+   "url": "https://jobs.ashbyhq.com/talkwell/talkwell-0"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "Help our customers launch their Talkwell agent.",
+    "url": "https://jobs.ashbyhq.com/talkwell/talkwell-0"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 5,
+  "flags": [],
+  "pages": [
+   "https://fernhill.example/",
+   "https://fernhill.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "greenhouse",
+   "url": "https://boards.greenhouse.io/fernhill",
+   "linked": true,
+   "read": true
+  },
+  "about": "Fernhill Outdoor | Boots, tents and packs | Outdoor gear, shipped from Leeds.",
+  "counts": {
+   "jobs": 3,
+   "test": 0,
+   "match": 2
+  },
+  "newest_match": "2026-12-18",
+  "newest_any": "2026-12-18",
+  "match_titles": [
+   "Customer Support Specialist",
+   "Support Automation Manager"
+  ],
+  "ad": {
+   "text": "You answer our customers by chat and email. We get about 900 questions a week in winter.",
+   "url": "https://boards.greenhouse.io/fernhill/jobs/4100"
+  },
+  "hot": [
+   {
+    "title": "Support Automation Manager",
+    "date": "2026-12-09",
+    "url": "https://boards.greenhouse.io/fernhill/jobs/4101"
+   }
+  ],
+  "others": [],
+  "itself": [
+   {
+    "quote": "You answer our customers by chat and email",
+    "url": "https://boards.greenhouse.io/fernhill/jobs/4100"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 6,
+  "flags": [],
+  "pages": [
+   "https://crewdesk.example/",
+   "https://crewdesk.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "ashby",
+   "url": "https://jobs.ashbyhq.com/crewdesk",
+   "linked": true,
+   "read": true
+  },
+  "about": "Crewdesk Staffing Cloud | Software for staffing agencies | Rota and pay in one app.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-17",
+  "newest_any": "2026-12-17",
+  "match_titles": [
+   "Customer Support Specialist"
+  ],
+  "ad": {
+   "text": "You answer our customers when payday goes wrong. We are hiring the second person on this team.",
+   "url": "https://jobs.ashbyhq.com/crewdesk/crewdesk-0"
+  },
+  "hot": [],
+  "others": [
+   {
+    "quote": "Crewdesk is the software a staffing agency uses to plan shifts.",
+    "url": "https://crewdesk.example/"
+   }
+  ],
+  "itself": [
+   {
+    "quote": "You answer our customers when payday goes wrong",
+    "url": "https://jobs.ashbyhq.com/crewdesk/crewdesk-0"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 7,
+  "flags": [
+   {
+    "code": "site_down",
+    "text": "ledgerly.example didn't open for the script. Open it yourself before you judge."
+   }
+  ],
+  "pages": [],
+  "errors": [
+   "https://ledgerly.example/: didn't open",
+   "https://www.ledgerly.example/: didn't open"
+  ],
+  "board": null,
+  "counts": {
+   "jobs": 0,
+   "test": 0,
+   "match": 0
+  },
+  "newest_match": null,
+  "newest_any": null,
+  "match_titles": [],
+  "ad": null,
+  "hot": [],
+  "others": [],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 8,
+  "flags": [],
+  "pages": [
+   "https://quillbank.example/",
+   "https://quillbank.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "lever",
+   "url": "https://jobs.lever.co/quillbank",
+   "linked": true,
+   "read": true
+  },
+  "about": "Quillbank | The bank account for freelancers | Invoices, tax and one account.",
+  "counts": {
+   "jobs": 2,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-15",
+  "newest_any": "2026-12-15",
+  "match_titles": [
+   "Customer Support Associate"
+  ],
+  "ad": {
+   "text": "Help our customers when a payment gets stuck. You work the weekend queue.",
+   "url": "https://jobs.lever.co/quillbank/quillbank-0"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "Help our customers when a payment gets stuck",
+    "url": "https://jobs.lever.co/quillbank/quillbank-0"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 9,
+  "flags": [
+   {
+    "code": "moved",
+    "text": "plumline.example now sends you to bigplumb.example. Sold, renamed or gone: check who you'd be writing to."
+   }
+  ],
+  "pages": [
+   "https://bigplumb.example/",
+   "https://bigplumb.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "greenhouse",
+   "url": "https://boards.greenhouse.io/bigplumb",
+   "linked": true,
+   "read": true
+  },
+  "about": "Bigplumb | Plumbers, booked online | Book a plumber today.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-14",
+  "newest_any": "2026-12-14",
+  "match_titles": [
+   "Customer Service Agent"
+  ],
+  "ad": {
+   "text": "Answer our customers when a pipe bursts. Nights and weekends.",
+   "url": "https://boards.greenhouse.io/bigplumb/jobs/4100"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "Answer our customers when a pipe bursts",
+    "url": "https://boards.greenhouse.io/bigplumb/jobs/4100"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 10,
+  "flags": [],
+  "pages": [
+   "https://tidewell.example/",
+   "https://tidewell.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "their site",
+   "url": "https://tidewell.example/careers",
+   "linked": true,
+   "read": true
+  },
+  "about": "Tidewell Hotels | Rooms by the sea | Six hotels on the coast.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-13",
+  "newest_any": "2026-12-13",
+  "match_titles": [
+   "Customer Service Agent, Night Desk"
+  ],
+  "ad": {
+   "text": "Answer our guests at night by phone and chat.",
+   "url": "https://tidewell.example/careers"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "Answer our guests at night by phone and chat.",
+    "url": "https://tidewell.example/careers"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 11,
+  "flags": [],
+  "pages": [
+   "https://kestrelgames.example/",
+   "https://kestrelgames.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "ashby",
+   "url": "https://jobs.ashbyhq.com/kestrelgames",
+   "linked": true,
+   "read": true
+  },
+  "about": "Kestrel Games | Makers of Hollow Tide | A game studio.",
+  "counts": {
+   "jobs": 9,
+   "test": 0,
+   "match": 9
+  },
+  "newest_match": "2026-12-16",
+  "newest_any": "2026-12-16",
+  "match_titles": [
+   "Customer Support - Korean",
+   "Customer Support - Japanese",
+   "Customer Support - German",
+   "Customer Support - Spanish",
+   "Customer Support - Portuguese",
+   "Customer Support - Polish",
+   "Customer Support - Turkish",
+   "Customer Support - Thai",
+   "and 1 more"
+  ],
+  "ad": {
+   "text": "Answer our players in Arabic. You sit with the live team.",
+   "url": "https://jobs.ashbyhq.com/kestrelgames/kestrelgames-8"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "Answer our players in Korean",
+    "url": "https://jobs.ashbyhq.com/kestrelgames/kestrelgames-0"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 12,
+  "flags": [],
+  "pages": [
+   "https://mosswell.example/",
+   "https://mosswell.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "ashby",
+   "url": "https://jobs.ashbyhq.com/mosswell",
+   "linked": true,
+   "read": true
+  },
+  "about": "Mosswell Health | See a physio this week | Online physiotherapy.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-04",
+  "newest_any": "2026-12-04",
+  "match_titles": [
+   "Customer Service Lead, Patients"
+  ],
+  "ad": {
+   "text": "You lead the team that answers our patients before and after a session.",
+   "url": "https://jobs.ashbyhq.com/mosswell/mosswell-0"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "You lead the team that answers our patients before and after a session.",
+    "url": "https://jobs.ashbyhq.com/mosswell/mosswell-0"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 13,
+  "flags": [],
+  "pages": [
+   "https://odalys.example/",
+   "https://odalys.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "lever",
+   "url": "https://jobs.lever.co/odalys",
+   "linked": true,
+   "read": true
+  },
+  "about": "Odalys Travel | Small ship cruises | Cruises for 40 people.",
+  "counts": {
+   "jobs": 2,
+   "test": 0,
+   "match": 0
+  },
+  "newest_match": null,
+  "newest_any": "2026-12-12",
+  "match_titles": [],
+  "ad": null,
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "Keep our guests safe.",
+    "url": "https://jobs.lever.co/odalys/odalys-0"
+   }
+  ],
+  "namesake": []
+ },
+ {
+  "id": 14,
+  "flags": [],
+  "pages": [
+   "https://corvid.example/",
+   "https://corvid.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "greenhouse",
+   "url": "https://boards.greenhouse.io/corvid",
+   "linked": true,
+   "read": true
+  },
+  "about": "Corvid Systems | Payroll that adds up | Payroll software.",
+  "counts": {
+   "jobs": 3,
+   "test": 3,
+   "match": 0
+  },
+  "newest_match": null,
+  "newest_any": null,
+  "match_titles": [],
+  "ad": null,
+  "hot": [],
+  "others": [],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 15,
+  "flags": [
+   {
+    "code": "one_ad_everywhere",
+    "text": "The same ad runs in 10 places. Often an agency or commission sales. A language or a region alone doesn't count."
+   }
+  ],
+  "pages": [
+   "https://peakline.example/",
+   "https://peakline.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "lever",
+   "url": "https://jobs.lever.co/peakline",
+   "linked": true,
+   "read": true
+  },
+  "about": "Peakline | People who get things done | Staff for growing companies.",
+  "counts": {
+   "jobs": 10,
+   "test": 0,
+   "match": 10
+  },
+  "newest_match": "2026-12-27",
+  "newest_any": "2026-12-27",
+  "match_titles": [
+   "Customer Support Representative"
+  ],
+  "ad": {
+   "text": "Our client, a home security brand, is looking for a support rep. You will be employed by them.",
+   "url": "https://jobs.lever.co/peakline/peakline-0"
+  },
+  "hot": [],
+  "others": [
+   {
+    "quote": "Our client, a home security brand, is looking for a support rep",
+    "url": "https://jobs.lever.co/peakline/peakline-0"
+   },
+   {
+    "quote": "We match companies with support and sales talent in 48 hours.",
+    "url": "https://peakline.example/"
+   }
+  ],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 16,
+  "flags": [],
+  "pages": [
+   "https://helperhive.example/",
+   "https://helperhive.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "greenhouse",
+   "url": "https://boards.greenhouse.io/helperhive",
+   "linked": true,
+   "read": true
+  },
+  "about": "HelperHive | Your team in Manila | Remote help for busy founders.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-26",
+  "newest_any": "2026-12-26",
+  "match_titles": [
+   "Customer Support Specialist (Remote)"
+  ],
+  "ad": {
+   "text": "You will work full time for one of our US clients, using their tools and their name.",
+   "url": "https://boards.greenhouse.io/helperhive/jobs/4100"
+  },
+  "hot": [],
+  "others": [
+   {
+    "quote": "You will work full time for one of our US clients, using their tools and their name.",
+    "url": "https://boards.greenhouse.io/helperhive/jobs/4100"
+   },
+   {
+    "quote": "Hire a virtual assistant for 9 dollars an hour.",
+    "url": "https://helperhive.example/"
+   }
+  ],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 17,
+  "flags": [],
+  "pages": [
+   "https://oakridge.example/",
+   "https://oakridge.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "lever",
+   "url": "https://jobs.lever.co/oakridge",
+   "linked": true,
+   "read": true
+  },
+  "about": "Oakridge Contact Services | Phones answered in your name.",
+  "counts": {
+   "jobs": 1,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2026-12-23",
+  "newest_any": "2026-12-23",
+  "match_titles": [
+   "Customer Service Advisor"
+  ],
+  "ad": {
+   "text": "You answer calls for one of our retail clients.",
+   "url": "https://jobs.lever.co/oakridge/oakridge-0"
+  },
+  "hot": [],
+  "others": [
+   {
+    "quote": "You answer calls for one of our retail clients.",
+    "url": "https://jobs.lever.co/oakridge/oakridge-0"
+   },
+   {
+    "quote": "Outsourced contact centre services for retailers.",
+    "url": "https://oakridge.example/"
+   }
+  ],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 18,
+  "flags": [],
+  "pages": [
+   "https://northgate-dallas.example/"
+  ],
+  "errors": [
+   "https://northgate-dallas.example/careers: answered 404"
+  ],
+  "board": null,
+  "about": "Northgate Life Dallas | A Northgate Life agency in Dallas.",
+  "counts": {
+   "jobs": 0,
+   "test": 0,
+   "match": 0
+  },
+  "newest_match": null,
+  "newest_any": null,
+  "match_titles": [],
+  "ad": null,
+  "hot": [],
+  "others": [],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 19,
+  "flags": [],
+  "pages": [
+   "https://northgatelife.example/",
+   "https://northgatelife.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "greenhouse",
+   "url": "https://boards.greenhouse.io/northgatelife",
+   "linked": true,
+   "read": true
+  },
+  "about": "Northgate Life | Life insurance since 1951.",
+  "counts": {
+   "jobs": 3,
+   "test": 0,
+   "match": 3
+  },
+  "newest_match": "2026-12-21",
+  "newest_any": "2026-12-21",
+  "match_titles": [
+   "Customer Service Representative (Remote)"
+  ],
+  "ad": {
+   "text": "This is a commission-only role. You are a 1099 contractor and sell our policies to union members.",
+   "url": "https://boards.greenhouse.io/northgatelife/jobs/4100"
+  },
+  "hot": [],
+  "others": [
+   {
+    "quote": "This is a commission-only role",
+    "url": "https://boards.greenhouse.io/northgatelife/jobs/4100"
+   },
+   {
+    "quote": "You are a 1099 contractor and sell our policies to union members.",
+    "url": "https://boards.greenhouse.io/northgatelife/jobs/4100"
+   }
+  ],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 20,
+  "flags": [],
+  "pages": [
+   "https://northgate-tampa.example/"
+  ],
+  "errors": [
+   "https://northgate-tampa.example/careers: answered 404"
+  ],
+  "board": null,
+  "about": "Northgate Life Tampa | A Northgate Life agency in Tampa.",
+  "counts": {
+   "jobs": 0,
+   "test": 0,
+   "match": 0
+  },
+  "newest_match": null,
+  "newest_any": null,
+  "match_titles": [],
+  "ad": null,
+  "hot": [],
+  "others": [],
+  "itself": [],
+  "namesake": []
+ },
+ {
+  "id": 21,
+  "flags": [],
+  "pages": [
+   "https://harrowfinch.example/",
+   "https://harrowfinch.example/careers"
+  ],
+  "errors": [],
+  "board": {
+   "kind": "greenhouse",
+   "url": "https://boards.greenhouse.io/harrowfinch",
+   "linked": true,
+   "read": true
+  },
+  "about": "Harrow & Finch | Department store | Clothes and home.",
+  "counts": {
+   "jobs": 2,
+   "test": 0,
+   "match": 1
+  },
+  "newest_match": "2017-09-05",
+  "newest_any": "2017-09-05",
+  "match_titles": [
+   "Customer Service Associate"
+  ],
+  "ad": {
+   "text": "Welcome our customers at the service desk.",
+   "url": "https://boards.greenhouse.io/harrowfinch/jobs/4100"
+  },
+  "hot": [],
+  "others": [],
+  "itself": [
+   {
+    "quote": "Welcome our customers at the service desk.",
+    "url": "https://boards.greenhouse.io/harrowfinch/jobs/4100"
+   }
+  ],
+  "namesake": []
+ }
+]

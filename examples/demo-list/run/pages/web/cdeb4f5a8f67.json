@@ -1,0 +1,9 @@
+{
+ "url": "https://tidewell.example/news",
+ "asked": "https://tidewell.example/news",
+ "text": "News | Tidewell Hotels\nHotel number seven\n11 December 2026\nWe open in Whitby in March. Every guest gets the same night desk.",
+ "dates": [
+  "2026-12-11"
+ ],
+ "kind": "page"
+}
